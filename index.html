@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+	<meta charset="UTF-8">
+	<title>Ekran ładowania</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div id="screen">
+		<h1 id="title">Trwa ładowanie...</h1>
+		<div id="track">
+			<div id="fill"></div>
+		</div>
+		<p id="loadingMessage">Przygotowywanie absolutnie niczego...</p>
+	</div>
+	<div id="blueScreen" aria-hidden="true">
+		<div class="blueScreenContent">
+			<div class="sadFace">:(</div>
+			<h2>Na Twoim komputerze wystąpił problem.</h2>
+			<p>Musimy go trochę przestraszyć i uruchomić ponownie.</p>
+			<p>Procent ukończenia: 100%</p>
+			<div class="errorCode">
+				KOD ZATRZYMANIA: TOO_MUCH_RAGEBAIT
+			</div>
+			<div id="miniGame">
+				<h3>Mini gra: złap wszystkie kulki</h3>
+				<p id="gameStatus">Pierwsza kulka pojawi się za 5 sekund.</p>
+			</div>
+		</div>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>

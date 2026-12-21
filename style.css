@@ -1,0 +1,133 @@
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	overflow: hidden;
+}
+
+#screen {
+	position: relative;
+	height: 100vh;
+	background:
+		radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.22), transparent 28%),
+		radial-gradient(circle at 80% 75%, rgba(244, 114, 182, 0.18), transparent 30%),
+		linear-gradient(135deg, #111827, #312e81 55%, #7c2d12);
+	color: white;
+	text-align: center;
+	box-sizing: border-box;
+	padding-top: min(26vh, 220px);
+}
+
+#title {
+	margin: 0 20px 24px;
+	font-size: clamp(32px, 6vw, 64px);
+	text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+#track {
+	width: min(320px, calc(100% - 40px));
+	height: 26px;
+	margin: 20px auto;
+	background: rgba(15, 23, 42, 0.72);
+	border: 2px solid rgba(255, 255, 255, 0.16);
+	border-radius: 999px;
+	overflow: hidden;
+	box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+#fill {
+	width: 0%;
+	height: 100%;
+	background: linear-gradient(90deg, #38bdf8, #a78bfa, #fb7185);
+	border-radius: inherit;
+	box-shadow: 0 0 18px rgba(167, 139, 250, 0.8);
+	transition: width 0.35s ease;
+}
+
+#loadingMessage {
+	min-height: 24px;
+	margin: 12px 20px;
+	color: #dbeafe;
+	font-weight: 700;
+}
+
+#blueScreen {
+	position: fixed;
+	inset: 0;
+	z-index: 100;
+	display: none;
+	align-items: center;
+	overflow: auto;
+	background:
+		radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.22), transparent 28%),
+		radial-gradient(circle at 80% 75%, rgba(244, 114, 182, 0.18), transparent 30%),
+		linear-gradient(135deg, #111827, #312e81 55%, #7c2d12);
+	color: #fff;
+	text-align: left;
+	font-family: Segoe UI, Arial, sans-serif;
+}
+
+#blueScreen.visible {
+	display: flex;
+}
+
+.blueScreenContent {
+	width: min(720px, calc(100% - 70px));
+	margin: 0 auto;
+}
+
+.sadFace {
+	font-size: 96px;
+	line-height: 1;
+	margin-bottom: 28px;
+}
+
+.blueScreenContent h2 {
+	font-size: clamp(24px, 4vw, 42px);
+	font-weight: 400;
+	margin: 0 0 18px;
+}
+
+.blueScreenContent p {
+	font-size: 18px;
+}
+
+.errorCode {
+	margin-top: 28px;
+	font-size: 16px;
+	letter-spacing: 0.5px;
+}
+
+#miniGame {
+	margin-top: 24px;
+}
+
+#miniGame h3 {
+	margin: 0 0 6px;
+}
+
+#gameStatus {
+	margin: 0 0 12px;
+	min-height: 22px;
+}
+
+.ball {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #f472b6;
+	box-shadow: 0 0 18px currentColor;
+	pointer-events: none;
+	will-change: left, top;
+}
+
+.ball.gameTarget {
+	pointer-events: auto;
+	cursor: pointer;
+	z-index: 110;
+}
+
+.ball.gameTarget:focus-visible {
+	outline: 3px solid #fff;
+	outline-offset: 3px;
+}
